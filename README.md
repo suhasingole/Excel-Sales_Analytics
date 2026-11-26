@@ -2,6 +2,12 @@
 
 # Excel Sales & Finance Analytics Project
 
+About the Project
+
+This project is based on AtliQ Hardware's sales and financial data. I completed this project as part of my Excel learning course.
+
+The objective was to analyse customer performance, market performance, sales targets and financial results using Microsoft Excel.
+
 ## 📊 Sales Report
 
 ### Project Objectives
